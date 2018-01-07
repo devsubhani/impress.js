@@ -22,7 +22,7 @@
     "url": "https://github.com/impress/impress.js/issues"
   },
   "scripts": {
-    "build": "node build.js",
+    "build": "node init && node build.js",
     "lint": "jshint src test/*.js && jscs src test/*.js",
     "test": "karma start --single-run",
     "test:dev": "karma start",
